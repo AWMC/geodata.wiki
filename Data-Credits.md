@@ -1,9 +1,9 @@
 Feature data:  
 * Pleiades (CC-BY)
-* Original work of the AWMC  
+* Work of the AWMC  
 
 Elevation data:  
-* Derived USGS supplied SRTM data, courtesy of the U.S. Geological Survey, in the public domain.
+* Derived USGS supplied SRTM data, courtesy of the U.S. Geological Survey (public domain)
 
 Geojson Data derived from:
 * VMAP0 (public domain)
@@ -14,5 +14,5 @@ Geojson Data derived from:
 Icons derived from:  
 * SJJB SVG Map Icons (CC-0)
 * Public domain files in wikimedia commons
-* Original work of the AWMC
+* Work of the AWMC
 
